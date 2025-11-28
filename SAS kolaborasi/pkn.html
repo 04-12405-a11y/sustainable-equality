@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPKn - Hak & Kewajiban Warga Negara</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #166534;
+      --primary-light: #4ade80;
+      --bg-light: #ecfdf5;
+      --text-dark: #065f46;
+    }
+
+    .dark-mode {
+      --bg-light: #081512;
+      --text-dark: #ffffff;
+      --primary: #0f3626;
+      --primary-light: #34d399;
+    }
+
+    body {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      font-family: system-ui, Segoe UI, Roboto;
+      transition: 0.4s ease-in-out;
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(79,255,198,0.35), transparent),
+                  radial-gradient(circle at 70% 80%, rgba(0,180,255,0.35), transparent),
+                  radial-gradient(circle at 50% 20%, rgba(255,100,150,0.35), transparent);
+      filter: blur(90px);
+      animation: aurora 15s infinite alternate ease-in-out;
+      z-index: -1;
+    }
+
+    @keyframes aurora {
+      0% { transform: translate(-10%, -10%) scale(1); }
+      50% { transform: translate(10%, 10%) scale(1.2); }
+      100% { transform: translate(-10%, -10%) scale(1); }
+    }
+
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    .navbar { background: var(--primary); }
+    .brand-logo { width: 55px; height: 55px; border-radius: 8px; margin-right: 10px; }
+
+    .toggle-btn {
+      background: var(--primary-light);
+      color: white;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-left: 12px;
+      transition: 0.3s;
+    }
+    .toggle-btn:hover { transform: scale(1.05); }
+
+    .hero {
+      height: 300px;
+      background: linear-gradient(120deg, var(--primary), #4ade80cc),
+                  url("https://images.unsplash.com/photo-1556767576-5ec41e3239f3?q=80");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      color: white;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .content-box {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(8px);
+      border-radius: 15px;
+      padding: 20px;
+      border: 1px solid #c7f9e9;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 25px;
+      transition: 0.3s;
+    }
+    .content-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .dark-mode .content-box {
+      background: rgba(15, 33, 29, 0.7);
+      border: 1px solid var(--primary-light);
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      padding: 18px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="./index.html">
+      <img src="serviam.png" class="brand-logo" alt="Serviam"> Proyek Sekolah
+    </a>
+
+    <button id="modeToggle" class="toggle-btn">Dark Mode</button>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navmenu">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link" href="./sejarah.html">Mei 1998: Luka Sejarah yang Harus Diingat Agar Tidak Terulang</a>
+        <a class="nav-link" href="./agama.html">Sikap Kritis, Tanggung Jawab, dan Iman Katolik dalam Kasus Kekerasan 1998</a>
+        <a class="nav-link active text-warning fw-semibold" href="./pkn.html">Tragedi 1998 dalam Perspektif HAM</a>
+        <a class="nav-link" href="./pkwu.html">video PKWU</a>
+        <a class="nav-link" href="./daftarpustaka.html">Daftar Pustaka</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" data-aos="fade-down">
+  <div class="container">
+    <h1 class="fw-bold">Hak & Kewajiban Warga Negara</h1>
+    <p class="lead">Analisis pelanggaran hak dalam kasus diskriminasi gender di Indonesia.</p>
+  </div>
+</section>
+
+<main class="container py-4">
+
+<!-- ANALISIS -->
+<div class="content-box" data-aos="fade-up">
+  <h3 class="fw-bold text-success">Analisis Pelanggaran Hak</h3>
+  <p>Kekerasan dan diskriminasi gender merupakan salah satu pelanggaran hak asasi yang serius karena berkaitan dengan martabat manusia, rasa aman, kesempatan yang sama, dan keadilan sosial. 
+    Tindakan seperti pelecehan seksual, merendahkan seseorang berdasarkan jenis kelamin, membatasi akses pendidikan atau karier 
+    karena gender, serta penindasan verbal maupun fisik termasuk dalam pelanggaran hak dasar warga negara.
+Dalam konteks sekolah atau lingkungan pendidikan, kasus seperti perundungan karena perempuan dianggap lemah, atau laki-laki dilarang menunjukkan emosi karena dianggap “tidak maskulin”,
+ menunjukkan adanya ketidaksetaraan norma sosial yang membatasi potensi seseorang. Dampak dari pelanggaran ini tidak hanya terjadi secara fisik, tetapi juga psikologis, seperti trauma,
+  stres, rendah diri, hingga penurunan prestasi akademik dan hilangnya rasa percaya diri. Jika dibiarkan, hal ini dapat menciptakan lingkungan tidak aman yang menormalisasi kekerasan, 
+  menyebabkan korban enggan berbicara karena takut disalahkan atau tidak dipercaya.
+Selain itu, diskriminasi gender juga merusak keadilan sosial karena menyebabkan adanya perlakuan yang berbeda bagi laki-laki dan perempuan dalam hak, kesempatan, maupun perlakuan hukum. Hal ini bertentangan dengan 
+nilai-nilai demokrasi dan prinsip negara hukum yang mewajibkan semua warga negara diperlakukan setara.
+Dengan demikian, kekerasan dan diskriminasi gender bukan hanya masalah moral, tetapi juga merupakan pelanggaran hak konstitusional warga negara karena menghilangkan hak seseorang untuk hidup aman, bebas dari ketakutan, 
+  dihormati martabatnya, dan memperoleh perlakuan yang adil di depan hukum.</p>
+</div>
+
+<div class="text-center my-4" data-aos="fade-up">
+  <img src="pkn.jpg" class="img-fluid rounded shadow-lg" alt="Ilustrasi Tragedi 1998" style="max-height: 400px; object-fit: cover;">
+</div>
+<!-- PASAL -->
+<div class="content-box" data-aos="fade-up" data-aos-delay="100">
+  <h3 class="fw-bold text-success">Pasal UUD 1945 Terkait Hak & Kewajiban Warga Negara</h3>
+  <ul>
+    <li><b>Pasal 27 Ayat (1):</b> Semua warga negara berkedudukan sama di mata hukum tanpa diskriminasi.
+        <br><small>➡ Pasal ini menjamin bahwa setiap warga negara, baik laki-laki maupun perempuan, memiliki kedudukan hukum yang sama. Tidak boleh ada perlakuan berbeda hanya karena jenis kelamin, agama, ras, atau status sosial.</small>
+    </li>
+    <li><b>Pasal 27 Ayat (2):</b> Setiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan.
+        <br><small>➡ Menekankan kewajiban negara dan masyarakat untuk memberikan kesempatan yang adil dalam dunia kerja dan kehidupan sosial, termasuk menolak diskriminasi gender di tempat kerja.</small>
+    </li>
+    <li><b>Pasal 28D Ayat (1):</b> Negara wajib melindungi setiap warga negara secara adil dalam hukum.
+        <br><small>➡ Artinya, jika terjadi pelanggaran hak, negara harus memberikan perlindungan hukum yang setara bagi semua warga, tanpa membeda-bedakan.</small>
+    </li>
+    <li><b>Pasal 28G Ayat (1):</b> Setiap orang berhak atas rasa aman, bebas dari ancaman, dan perlakuan tidak manusiawi.
+        <br><small>➡ Pasal ini mengatur perlindungan terhadap kekerasan, intimidasi, atau diskriminasi, sehingga setiap individu dapat hidup aman dan dihormati martabatnya.</small>
+    </li>
+    <li><b>Pasal 28H Ayat (1-2):</b> Setiap orang berhak mendapatkan kesempatan yang sama dalam memperoleh pendidikan, pekerjaan, dan perlakuan sosial yang adil.
+        <br><small>➡ Menekankan kesetaraan kesempatan, termasuk bagi perempuan, anak, dan kelompok minoritas, untuk memperoleh pendidikan, pekerjaan, dan pelayanan sosial yang adil.</small>
+    </li>
+    <li><b>Pasal 28I Ayat (2):</b> Setiap orang berhak bebas dari perlakuan diskriminatif atas dasar apapun dan wajib menghormati hak orang lain.
+        <br><small>➡ Menguatkan prinsip non-diskriminasi, menegaskan bahwa diskriminasi gender atau bentuk diskriminasi lain tidak diperbolehkan.</small>
+    </li>
+    <li><b>Pasal 29 Ayat (2):</b> Negara menjamin kemerdekaan setiap warga negara dalam memeluk agama dan beribadah menurut agamanya.
+        <br><small>➡ Berkaitan dengan hak kebebasan beragama dan keyakinan, yang juga termasuk bagian dari hak asasi manusia dan kesetaraan.</small>
+    </li>
+  </ul>
+</div>
+
+<!-- PERAN -->
+<div class="content-box" data-aos="fade-up" data-aos-delay="200">
+  <h4 class="section-title">Peran Warga Negara</h4>
+  <p>Warga negara tidak hanya menjadi penerima hak, tetapi juga memiliki tanggung jawab aktif untuk menciptakan lingkungan yang aman, adil, dan setara bagi seluruh masyarakat, termasuk dalam hal kesetaraan gender. Peran warga negara sangat penting karena kekerasan berbasis gender sering terjadi bukan hanya karena tindakan pelaku, tetapi juga karena adanya budaya diam (silent culture), normalisasi perilaku merendahkan, serta kurangnya keberanian untuk menentang ketidakadilan.
+Berikut peran warga negara yang dijelaskan secara lebih mendalam:</p>
+<ul>
+<li><strong>Hak dan Martabat Setiap Individu:</strong> Setiap warga negara harus memahami bahwa semua orang—baik laki-laki, perempuan, maupun individu non-biner—memiliki hak yang sama untuk dihormati. Sikap menghormati mencakup:
+Tidak membuat candaan yang merendahkan gender tertentu (misogyny jokes atau toxic masculinity jokes).
+Tidak menilai kemampuan seseorang hanya berdasarkan jenis kelamin.
+Tidak memaksakan stereotip seperti “perempuan harus lembut” atau “laki-laki tidak boleh menangis”.
+Dengan mengembangkan pola pikir yang menghargai martabat manusia, warga negara ikut mencegah diskriminasi sebelum terjadi.</li>
+<li><strong>Berperilaku Sesuai Hukum dan Norma Kesetaraan:</strong>
+Kesadaran untuk mematuhi hukum, termasuk Undang-Undang Perlindungan Perempuan dan Anak, UU TPKS (Tindak Pidana Kekerasan Seksual), dan pasal dalam UUD 1945 sangat penting. Hal ini mencerminkan bahwa:
+Setiap warga negara memiliki kewajiban mencegah terjadinya kekerasan.
+Pelaku harus bertanggung jawab di bawah hukum, bukan hanya sekadar ditegur secara sosial.
+Ketaatan hukum menunjukkan bahwa warga negara mendukung negara dalam melindungi korban dan menegakkan keadilan.</li>
+<li><strong> Melapor dan Tidak Diam Ketika Melihat Pelanggaran:</strong>
+Diam terhadap kekerasan gender dapat memperkuat budaya ketidakadilan. Oleh karena itu, warga negara perlu:
+Menjadi saksi yang berani melapor ketika melihat pelecehan atau perundungan.
+Mendukung korban agar merasa aman dalam menyampaikan pengalaman.
+Tidak menyalahkan korban (victim blaming), tetapi fokus pada perilaku pelaku.
+Langkah sederhana seperti mendampingi korban melapor dapat membuat perubahan besar terhadap keadilan sosial.</li>
+<li><strong>dalam Edukasi Kesetaraan Gender:</strong>
+Kesadaran masyarakat dapat berkembang ketika ada pendidikan dan diskusi terbuka. Warga negara dapat berperan dengan:
+Mengikuti seminar, diskusi, atau pelatihan tentang gender, HAM, dan anti kekerasan.
+Membagikan informasi edukatif melalui media sosial.
+Menghindari dan melawan berita hoaks atau konten digital yang merendahkan perempuan atau laki-laki.
+Edukasi ini menciptakan masyarakat berpengetahuan yang mampu bersikap kritis terhadap kekerasan gender.</li>
+<li><strong>Membentuk Lingkungan yang Aman, Inklusif, dan Tidak Diskriminatif:</strong>
+Warga negara dapat berkontribusi dalam menciptakan budaya kesetaraan, terutama di lingkungan sekolah, keluarga, atau tempat kerja dengan cara:
+Mendorong budaya menghargai perbedaan gender.
+Membangun komunikasi yang saling menghormati.
+Memberikan ruang aman (safe space) berbicara tanpa takut dihakimi.
+Lingkungan yang suportif membantu korban pulih secara fisik maupun mental.</li>
+</ul>
+</div>
+
+</main>
+
+<footer class="text-center">
+  <p class="mb-1">© SMA Santa Theresia Jakarta</p>
+  <p class="mb-0">"Menjadi pemimpin yang peduli, kreatif, dan berwawasan global"</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+
+// Dark Mode with localStorage
+const toggle = document.getElementById("modeToggle");
+if(localStorage.getItem("darkMode") === "true") document.body.classList.add("dark-mode");
+toggle.textContent = document.body.classList.contains("dark-mode") ? "Light Mode" : "Dark Mode";
+
+toggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark-mode");
+  localStorage.setItem("darkMode", document.body.classList.contains("dark-mode"));
+  toggle.textContent = document.body.classList.contains("dark-mode") ? "Light Mode" : "Dark Mode";
+});
+
+// Smooth page transition
+document.querySelectorAll('a').forEach(a=>{
+  if(a.href && !a.href.includes("#")){
+    a.addEventListener('click', e=>{
+      e.preventDefault();
+      const href = a.href;
+      document.body.style.opacity=0;
+      setTimeout(()=>{window.location=href;},400);
+    });
+  }
+});
+</script>
+
+</body>
+</html>

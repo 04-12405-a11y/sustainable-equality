@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agama Katolik - Martabat & Tanggung Jawab</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary:#166534;
+      --primary-light:#4ade80;
+      --bg-light:#ecfdf5;
+      --text-dark:#065f46;
+      --card-bg:white;
+      --library-bg:#d1fae5;
+    }
+
+    body.dark {
+      --bg-light:#0a1411;
+      --text-dark:white;
+      --primary:#0d3b29;
+      --primary-light:#32c178;
+      --card-bg:#142820;
+      --library-bg:#0f2620;
+    }
+
+    body {
+      background:var(--bg-light);
+      color:var(--text-dark);
+      font-family:system-ui,Segoe UI,Roboto;
+      opacity:0;
+      animation:fadeIn 0.7s forwards;
+      transition:0.3s ease-in-out;
+    }
+
+    @keyframes fadeIn { to { opacity:1; } }
+
+    /* Moving background */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(45deg, #34d399, #10b981, #047857, #166534);
+      background-size: 400% 400%;
+      z-index: -1;
+      animation: gradientMove 12s infinite alternate ease-in-out;
+      opacity: 0.15;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    .navbar { background:var(--primary); transition:0.3s; }
+    .brand-logo { width:40px; height:40px; background:white; border-radius:6px; padding:4px; margin-right:8px; }
+
+    .hero {
+      height:300px;
+      background:linear-gradient(120deg,var(--primary),#4ade80cc),
+                 url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80");
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      color:white;
+      text-shadow:0 3px 8px rgba(0,0,0,0.5);
+    }
+
+    .section-title { font-weight:700; color:var(--primary); }
+    body.dark .section-title { color:var(--primary-light); }
+
+    .card-box {
+      background:var(--card-bg);
+      padding:20px;
+      border-radius:14px;
+      box-shadow:0 4px 14px rgba(0,0,0,0.12);
+      margin-bottom:20px;
+      transition:0.3s;
+    }
+    .card-box:hover {
+      transform: translateY(-5px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.18);
+    }
+
+    .source-box {
+      background:var(--library-bg);
+      padding:16px;
+      border-left:5px solid var(--primary);
+      border-radius:12px;
+      margin-top:10px;
+    }
+
+    .toggle-btn {
+      background:var(--primary-light);
+      border:none;
+      padding:8px 18px;
+      border-radius:20px;
+      color:white;
+      font-weight:600;
+      margin-left:10px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+    .toggle-btn:hover { transform:scale(1.05); }
+
+    footer {
+      background:var(--primary);
+      color:white;
+      padding:20px 0;
+      margin-top:50px;
+      transition:0.3s;
+    }
+
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="./index.html">
+      <img src="serviam.png" class="brand-logo" alt="Serviam">
+    </a>
+
+    <button id="modeToggle" class="toggle-btn">Dark Mode</button>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navmenu">
+        <div class="navbar-nav ms-auto">
+      <a class="nav-link" href="./index.html">Home</a>
+      <a class="nav-link" href="./sejarah.html">Mei 1998: Luka Sejarah yang Harus Diingat Agar Tidak Terulang</a>
+      <a class="nav-link active text-warning fw-semibold" href="./agama.html">Kritik, Tanggung Jawab, dan Iman Katolik dalam Kekerasan 1998</a>
+      <a class="nav-link" href="./pkn.html">Tragedi 1998 dalam Perspektif HAM</a>
+      <a class="nav-link" href="./pkwu.html">Vidio PKWU</a>
+      <a class="nav-link" href="./daftarpustaka.html">Daftar Pustaka</a>
+    </div>
+    </div>
+  </div>
+</nav>
+
+ <!-- HERO -->
+  <section class="hero" data-aos="fade-down">
+    <div class="container">
+      <h1 class="fw-bold display-6">Agama Katolik: Martabat, Kritis & Tanggung Jawab</h1>
+      <p class="lead">Menerapkan ajaran Katolik dalam kehidupan sehari-hari dan gaya hidup saat ini.</p>
+    </div>
+  </section>
+
+  <!-- KONTEN -->
+  <main class="container py-5">
+
+  <!-- Bagian 1 -->
+  <div class="card-box" data-aos="fade-up">
+    <h3 class="section-title">Makna Martabat Manusia</h3>
+    <p>Pelecehan dan kekerasan seksual melanggar martabat manusia.
+Dalam iman Katolik, setiap orang diciptakan sebagai  <strong>Imago Dei</strong>Kekerasan seksual pada 1998 merupakan penghinaan langsung terhadap martabat perempuan sebagai 
+ciptaan Allah yang berharga. Tindakan ini bukan hanya kejahatan fisik, tetapi juga dosa berat yang merusak martabat diri dan sesama.
+</p>
+  </div>
+
+  <div class="text-center my-4" data-aos="fade-up">
+  <img src="agama2jpg.jpg" class="img-fluid rounded shadow-lg" alt="Ilustrasi Tragedi 1998" style="max-height: 400px; object-fit: cover;">
+</div>
+  <!-- Bagian 2 -->
+  <div class="card-box" data-aos="fade-up" data-aos-delay="150">
+    <h4 class="section-title">Peran Media & Pentingnya Sikap Kritis</h4>
+    <p>Dalam peristiwa Tragedi 1998, salah satu faktor utama yang memperburuk situasi adalah penyebaran informasi yang tidak benar dan berita provokatif. Pada masa itu,
+       media massa dan kabar mulut ke mulut menyebarkan narasi penuh kebencian terhadap kelompok tertentu, terutama etnis Tionghoa. Kurangnya sikap kritis membuat masyarakat 
+       langsung percaya tanpa menyaring kebenaran informasi tersebut. Reaksi emosional mengalahkan akal budi, sehingga banyak orang ikut dalam tindakan kekerasan tanpa memahami
+        siapa sebenarnya yang menjadi korban.</p>
+
+    <p>Sikap kritis berarti:</p>
+    <ul class="mt-2">
+      <li>menyaring kebenaran informasi,</li>
+      <li>menghindari hoaks,</li>
+      <li>tidak terprovokasi emosi,</li>
+      <li>menolak narasi kekerasan.</li>
+    </ul>
+  </div>
+
+  <!-- Bagian 3 -->
+  <div class="card-box" data-aos="fade-up" data-aos-delay="300">
+    <h4 class="section-title">Faktor Moral: Mengapa Kekerasan Seksual Bisa Terjadi?</h4>
+    <p>Kekerasan seksual 1998 terjadi karena adanya kegagalan moral yang sangat besar, baik pada
+       tingkat individu maupun masyarakat. Nilai moral runtuh ketika orang:
+
+        <ul class="mt-2">
+        <li>Kehilangan kontrol diri</li>
+        <li>mengikuti dorongan massa</li>
+        <li>menganggap perempuan sebagai objek</li>
+        <li>membiarkan kebenciam menguasai diri,atau ketika pemimpin tidak memberikan teladan yang baik.</li>
+        </ul>
+
+    <p>Dalam iman Katolik, kekerasan seksual merupakan:</p>
+    <ul class="mt-2">
+    <li>Dosa berat</li>
+    <li>Pelanggaran terhadap cinta kasih</li>
+    <li>Penodaan terhadap tubuh sebagai bait Roh Kudus</li>
+    <li>Ketidakadilan sosial yang melukai hati Allah.</li>
+    </ul>
+
+</p>
+  </div>
+
+
+ <!-- Bagian 4 -->
+  <div class="card-box" data-aos="fade-up" data-aos-delay="600">
+    <h4 class="section-title">Kesimpulan: Penerapan Iman Katolik dalam Kehidupan Saat Ini</h4>
+    
+    <p>Belajar dari tragedi 1998, kita harus:</p>
+    
+    <ul class="mt-2">
+      <li>✔ menjadi pribadi yang kritis terhadap pengaruh media</li>
+      <li>✔ hidup dalam tanggung jawab moral</li>
+      <li>✔ menolak ideologi kebencian, rasisme, dan objektifikasi</li>
+      <li>✔ menjaga nilai iman bahwa tubuh manusia adalah suci</li>
+      <li>✔ membela mereka yang rentan dan menjadi korban</li>
+      <li>✔ menghindari stereotip dan memperkuat kasih Kristiani</li>
+      <li>✔ menggunakan media sosial secara bijak dan penuh empati</li>
+    </ul>
+
+    <p class="mt-3">
+      Dengan demikian, peristiwa 1998 bukan hanya menjadi catatan sejarah, tetapi refleksi iman yang menuntun kita
+      pada cara hidup yang lebih dewasa, bermoral, dan penuh kasih, sesuai teladan <strong>Yesus Kristus</strong>.
+    </p>
+  </div>
+
+</main>
+<footer class="text-center">
+  <p class="mb-1">© SMA Santa Theresia</p>
+  <p class="mb-0">"Menjadi pemimpin yang peduli, kreatif dan berwawasan global"</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  const toggle = document.getElementById("modeToggle");
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    toggle.textContent = document.body.classList.contains("dark") ? "Light Mode" : "Dark Mode";
+    localStorage.setItem("darkMode", document.body.classList.contains("dark"));
+  });
+
+  if(localStorage.getItem("darkMode") === "true") {
+    document.body.classList.add("dark");
+    toggle.textContent = "Light Mode";
+  }
+</script>
+
+</body>
+</html>
